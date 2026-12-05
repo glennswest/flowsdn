@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### 2026-12-05
+- **docs:** docs/reports: flowsdn history report 2026-12-05 (lines, tests, agent-hours week by week; Cilium baseline), Markdown + PDF + weekly TSV.
+
 ### 2026-11-27 (#446)
 - **fix(test):** In a pod, the test container no longer runs kernel-check's guest init. The runtime starts `/test
   <suite>` as PID 1, and `/test` took that for the qemu guest: it mounted a tmpfs on `/run`, which hid the
